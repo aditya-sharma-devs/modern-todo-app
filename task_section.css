@@ -1,34 +1,28 @@
 :root {
+  --bg-page:          #060d1a; 
+  --bg-surface:       #0f1e35; 
+  --bg-elevated:      #172542;
+  --bg-overlay:       #1e3054;
+  --bg-card:          #f0f4ff;   
+  --bg-input:         #e2e8f0;  
  
-  /* --- Backgrounds (dark elevation scale) --- */
-  --bg-page:          #060d1a;   /* deepest page base */
-  --bg-surface:       #0f1e35;   /* task / perf sections */
-  --bg-elevated:      #172542;   /* nav, panels */
-  --bg-overlay:       #1e3054;   /* modals, dropdowns */
-  --bg-card:          #f0f4ff;   /* light card surface */
-  --bg-input:         #e2e8f0;   /* form inputs */
+  --accent-subtle:    #eef0ff;   
+  --accent:           #6366f1;  
+  --accent-hover:     #4f46e5;  
+  --accent-active:    #4338ca;  
+  --accent-muted:     #c7d2fe;  
+  --accent-deep:      #1e1b4b;   
  
-  /* --- Accent / Brand (indigo) --- */
-  --accent-subtle:    #eef0ff;   /* subtle highlight bg */
-  --accent:           #6366f1;   /* default state */
-  --accent-hover:     #4f46e5;   /* hover state */
-  --accent-active:    #4338ca;   /* active/pressed */
-  --accent-muted:     #c7d2fe;   /* text on dark accent bg */
-  --accent-deep:      #1e1b4b;   /* focus ring base color */
+  --text-primary:     #f8fafc;   
+  --text-muted:       #94a3b8;   
+  --text-subtle:      #475569;   
+  --text-on-light:    #0f172a;   
+  --text-on-accent:   #ffffff;   
  
-  /* --- Typography --- */
-  --text-primary:     #f8fafc;   /* headings / body on dark */
-  --text-muted:       #94a3b8;   /* subtext, labels */
-  --text-subtle:      #475569;   /* placeholders */
-  --text-on-light:    #0f172a;   /* text on card / input */
-  --text-on-accent:   #ffffff;   /* text on accent buttons */
- 
-  /* --- Borders --- */
-  --border-subtle:    #1e3054;   /* faint structural lines */
-  --border-default:   #334155;   /* normal dividers */
-  --border-accent:    #6366f1;   /* focus ring color */
- 
-  /* --- Radius scale --- */
+  --border-subtle:    #1e3054;   
+  --border-default:   #334155;   
+  --border-accent:    #6366f1;   
+
   --radius-sm:        4px;
   --radius-md:        8px;
   --radius-lg:        12px;
