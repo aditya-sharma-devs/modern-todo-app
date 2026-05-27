@@ -1,0 +1,165 @@
+:root {
+ 
+  /* --- Backgrounds (dark elevation scale) --- */
+  --bg-page:          #060d1a;   /* deepest page base */
+  --bg-surface:       #0f1e35;   /* task / perf sections */
+  --bg-elevated:      #172542;   /* nav, panels */
+  --bg-overlay:       #1e3054;   /* modals, dropdowns */
+  --bg-card:          #f0f4ff;   /* light card surface */
+  --bg-input:         #e2e8f0;   /* form inputs */
+ 
+  /* --- Accent / Brand (indigo) --- */
+  --accent-subtle:    #eef0ff;   /* subtle highlight bg */
+  --accent:           #6366f1;   /* default state */
+  --accent-hover:     #4f46e5;   /* hover state */
+  --accent-active:    #4338ca;   /* active/pressed */
+  --accent-muted:     #c7d2fe;   /* text on dark accent bg */
+  --accent-deep:      #1e1b4b;   /* focus ring base color */
+ 
+  /* --- Typography --- */
+  --text-primary:     #f8fafc;   /* headings / body on dark */
+  --text-muted:       #94a3b8;   /* subtext, labels */
+  --text-subtle:      #475569;   /* placeholders */
+  --text-on-light:    #0f172a;   /* text on card / input */
+  --text-on-accent:   #ffffff;   /* text on accent buttons */
+ 
+  /* --- Borders --- */
+  --border-subtle:    #1e3054;   /* faint structural lines */
+  --border-default:   #334155;   /* normal dividers */
+  --border-accent:    #6366f1;   /* focus ring color */
+ 
+  /* --- Radius scale --- */
+  --radius-sm:        4px;
+  --radius-md:        8px;
+  --radius-lg:        12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.25rem;
+}
+
+@media (max-width: 768px) {
+    main{
+        grid-template-columns: 1fr;
+    }
+    .task_section,
+    .performance_section{
+        height: auto;
+    }
+}
+
+.task_section {
+  height: 100vh;
+  background-color: var(--bg-surface);
+  display: grid;
+  align-items: center;
+  justify-items: center;
+}
+.app_name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+}
+.task_manager {
+  display: grid;
+  justify-items: center;
+  width: 90%;
+  gap: 2vh;
+}
+.task_input {
+  height: 10vh;
+  padding: 0px 10px 0px 10px;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.task_input input {
+  background-color: var(--bg-input);
+  color: var(--text-on-light);
+  border-radius: var(--radius-md);
+  padding: 0px 0px 0px 10px;
+  height: 60%;
+  width: 70%;
+}
+.task_input input::placeholder{
+    color: var(--text-subtle);
+}
+.task_input input:focus{
+    outline: 2px solid var(--border-accent);
+  outline-offset: 1px;
+}
+.task_input button {
+  height: 60%;
+  background-color: var(--accent);
+  color: var(--text-on-accent);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  border: none;
+  min-width: 60px;
+}
+.task_input button:hover {
+  background-color: var(--accent-hover);
+}
+ 
+.task_input button:active {
+  background-color: var(--accent-active);
+}
+.task_book {
+  width: 100%;
+  height: 60vh;
+  border-radius: 10px;
+    border-radius: var(--radius-lg);
+  background-color: var(--bg-overlay);
+  padding: 5%;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  border: 1px solid var(--border-subtle);
+}
+.task_book ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0;
+}
+.task_book ul li {
+  font-size: large;
+  font-weight: 800;
+  border-radius: var(--radius-md);
+  padding: 0.75rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--accent);
+  color: var(--text-on-accent);
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+.task_book ul li span {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  /* overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap; */
+  padding-right: 2rem;
+}
+.task_book ul li.completed {
+  opacity: 0;
+}
+.task_book ul li.completed span {
+  text-decoration: line-through;
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO-DO APP</title>
+    <link rel="stylesheet" href="task_section.css" />
+    <link rel="stylesheet" href="performance_section.css" />
+  </head>
+  <body>
+    <main>
+      <div class="task_section">
+        <div class="app_name">
+          <h1>TO_DO_APP</h1>
+        </div>
+        <div class="task_manager">
+          <div class="task_input">
+            <input
+              id="task_text_input"
+              type="text"
+              placeholder="Enter a new task!"
+            />
+            <button id="task_add_button">ADD</button>
+          </div>
+          <div class="task_book">
+            <ul class="task_list"></ul>
+          </div>
+        </div>
+      </div>
+      <div class="performance_section">
+        <nav>
+          <a href="" class="about">About</a>
+          <a href="" class="contact">Contact</a>
+        </nav>
+        <div class="tracker">
+          <div class="history">
+            <div class="history_header">
+              <h3>History</h3>
+              <button id="hist_del_btn"><img height="100%" src="delete.svg" alt="dlt"></button>
+            </div>
+            <div class="history_book">
+              <ul class="history_list"></ul>
+            </div>
+          </div>
+          <div class="stats">Stats</div>
+        </div>
+        <div class="chart">Charts</div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
